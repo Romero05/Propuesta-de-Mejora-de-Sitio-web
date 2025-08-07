@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.header {
+  background-color: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: orange;
+}
+
+.search-box {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.search-box input {
+  padding: 0.4rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.search-box button {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.categorias {
+  background-color: #fff;
+  padding: 2rem;
+  text-align: center;
+}
+
+.categoria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.categoria {
+  background-color: #eee;
+  padding: 1rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.categoria:hover {
+  background-color: #ddd;
+}
+
+.fuentes {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.fuente-card {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.fuente-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.preview {
+  font-size: 2rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.btn-descargar {
+  background-color: #007bff;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-descargar:hover {
+  background-color: #0056b3;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #111;
+  color: white;
+  margin-top: 2rem;
+}
+
+.info-fuente {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.botones button {
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-descargar {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-preview {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-donar {
+  background-color: #ffc107;
+  color: black;
+}
+
+.btn-descargar:hover {
+  background-color: #0056b3;
+}
+
+.btn-preview:hover {
+  background-color: #5a6268;
+}
+
+.btn-donar:hover {
+  background-color: #e0a800;
+}
+
